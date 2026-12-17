@@ -7,3 +7,12 @@
 !4DPop-Family-*/Components/*.4dbase
 4DPop-Family-main.dmg
 *.4DProject
+*.code-workspace
+test_4DPop/Project/DerivedData
+test_4DPop/Preferences
+test_4DPop/Data
+Methode[0-9].4dm
+Method[0-9].4dm
+test_4DPop/Project/Sources/folders.json
+test_4DPop/Settings
+userPreferences.*
